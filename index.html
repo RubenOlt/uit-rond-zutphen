@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uit rond Zutphen</title>
+<meta name="claude:search" content="Een regionale uitagenda met evenementen in en rond een Hanzestad aan de IJssel en de omliggende dorpen. Bezoekers filteren op dorp of zoeken op trefwoord en openen per evenement de website van de organisator. Kaarten met foto, datum, locatie, korte beschrijving en een vaste link, op een baksteenrode kop met een silhouet van torens. Ook bekend als evenementenkalender, activiteitenoverzicht of wat-is-er-te-doen pagina.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ee,#17130f);--card:light-dark(#fff,#241d18);--ink:light-dark(#1d1815,#f2ece6);--mute:light-dark(#62574f,#b7aaa0);--brick:#9c2f22;--brickd:#6e1f16;--river:light-dark(#0f6e78,#5cc6cf);--line:light-dark(#e3dbd4,#3a3029)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+.band{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--brick);color:#fff;position:relative;overflow:hidden;padding-top:clamp(28px,5vw,56px)}
+header h1{font:800 clamp(34px,6vw,52px)/1.05 Archivo,system-ui,sans-serif;margin:0 0 10px}
+header p{margin:0;max-width:60ch;color:#f6dcd6;font-size:17px}
+header svg{display:block;width:100%;height:auto;margin-top:22px}
+nav.tools{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:12px}
+nav .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chips{display:flex;gap:6px;flex-wrap:wrap;flex:1 1 100%}
+.chips button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;white-space:nowrap;flex:none}
+.chips button[aria-pressed=true]{background:var(--brick);border-color:var(--brick);color:#fff}
+.chips button{touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none}
+.chips button[aria-pressed=true]:not([data-t=Alle])::before{content:'\2713\00a0'}
+.count{margin:0 0 6px;color:var(--mute);font-size:14px}
+.fields{display:flex;gap:8px;flex:1 1 100%}
+#q,#cat{font:16px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+#q{flex:1 1 auto;width:100%}
+#cat{flex:0 0 auto;max-width:48%;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--river);outline-offset:2px}
+main{padding-block:28px 56px}
+h2{font:800 clamp(22px,4vw,28px)/1.1 Archivo,sans-serif;margin:28px 0 14px}
+/* Fixed columns per screen size: phone 1, tablet 2, desktop 3 */
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media (min-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
+@media (min-width:1024px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}}
+/* Every card is the same size: fixed image ratio, fixed number of text lines */
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;height:100%}
+.ph{aspect-ratio:16/9;background:var(--brickd);position:relative;flex:none}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph .fb{position:absolute;inset:0;display:grid;place-items:center;color:#f6dcd6;font:800 26px Archivo,sans-serif;background:linear-gradient(160deg,var(--brick),var(--brickd))}
+.date{position:absolute;left:12px;top:12px;background:#fff;color:#1d1815;border-radius:10px;padding:6px 10px;text-align:center;line-height:1.05;box-shadow:0 2px 8px #0004}
+.date b{display:block;font:800 24px Archivo,sans-serif}
+.date span{font-size:13px;font-weight:600;color:var(--brick)}
+.new{position:absolute;right:12px;top:12px;background:var(--river);color:#fff;font:600 13px Inter;padding:4px 10px;border-radius:12px}
+.bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.lbl{align-self:flex-start;font:600 12px/1 Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:var(--lb);color:var(--lc)}
+.clamp{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
+.bd h3{font:800 21px/1.2 Archivo,sans-serif;margin:0;-webkit-line-clamp:2;line-clamp:2;height:2.4em}
+.meta{color:var(--mute);font-size:14px;line-height:1.45;display:grid;gap:2px}
+.meta span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta strong{color:var(--river);font-weight:600}
+.bd p{margin:0;-webkit-line-clamp:3;line-clamp:3;height:4.65em}
+.cta{margin-top:auto;padding-top:8px;display:flex;flex-direction:column;gap:6px}
+.src{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* Category colours */
+.c-museum{--lb:light-dark(#efe4f7,#3a2a48);--lc:light-dark(#5b2b84,#dcc4f0)}
+.c-muziek{--lb:light-dark(#e1f1f3,#1d3c40);--lc:light-dark(#0b5a62,#a6e2e8)}
+.c-theater{--lb:light-dark(#fbe3e0,#4a2420);--lc:light-dark(#8a2a1e,#f3beb6)}
+.c-kerst{--lb:light-dark(#e2f2e4,#1f3d24);--lc:light-dark(#1f6b2c,#aee0b6)}
+.c-kinderen{--lb:light-dark(#fff1cc,#4a3a12);--lc:light-dark(#7a5300,#f4d98a)}
+.c-wandelen,.c-sport{--lb:light-dark(#e6efd9,#33401f);--lc:light-dark(#4b6420,#cfe3a8)}
+.c-lezing,.c-workshop{--lb:light-dark(#e4e9f6,#262f48);--lc:light-dark(#2e4683,#c3cff0)}
+.c-beurs,.c-markt,.c-feest{--lb:light-dark(#fde6d3,#4a2e16);--lc:light-dark(#8a4510,#f5c9a0)}
+.c-overig{--lb:light-dark(#ece7e2,#3a3029);--lc:light-dark(#4a3f37,#d9cec5)}
+/* Phones and tablets: one scrollable row of town chips so the sticky bar stays small */
+@media (max-width:1023px){
+ .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px);scroll-padding-inline:max(5vw,16px)}
+ .chips::-webkit-scrollbar{display:none}
+}
+@media (max-width:639px){
+ nav.tools{padding-block:10px}
+ .chips button{min-height:40px;padding:0 12px}
+ #q,#cat{min-height:42px}
+ header p{font-size:15px}
+ .bd{padding:14px 16px 16px}
+ .bd h3{font-size:19px}
+}
+@media (min-width:1024px){.chips{flex:1 1 0}.fields{flex:0 1 440px}}
+.cta a.go{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;background:var(--brick);color:#fff;font-weight:600;text-decoration:none;padding:0 14px;text-align:center}
+.cta a.go:hover{background:var(--brickd)}
+.src{font-size:13px;color:var(--mute)}
+.src a{color:var(--mute)}
+.empty{padding:40px 0;color:var(--mute)}
+footer{background:var(--brickd);color:#f6dcd6;padding-block:28px;font-size:14px}
+footer p{margin:4px 0}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <h1>Uit rond Zutphen</h1>
+  <p>Evenementen in Zutphen, Warnsveld, Vorden, Baak, Steenderen, Voorst, Eefde, Gorssel, Vierakker, Wichmond, Brummen, Bronkhorst, Kranenburg, Almen, Halle, Hengelo, Keijenborg en Toldijk. Elke ochtend bijgewerkt.</p>
+ </div>
+ <svg viewBox="0 0 1200 120" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <path fill="#7e261b" d="M0 120V92h60V70h30v22h70V58l18-20 18 20v34h80V80h40V50l14-30 14 30v30h60V96h90V62h24V30l20-26 20 26v32h24v34h110V74l30-24 30 24v22h90V60h20V36l16-22 16 22v24h20v36h110V84h60v-8h40v44z"/>
+  <path fill="#6e1f16" d="M0 120v-14h1200v14z"/>
+  <path fill="#0f6e78" opacity=".55" d="M0 112c120-6 240 6 360 0s240-6 360 0 240 6 480-2v10H0z"/>
+ </svg>
+</header>
+<nav class="tools band" aria-label="Filters">
+ <div class="wrap row">
+  <div class="chips" id="chips"></div>
+  <div class="fields">
+   <input id="q" type="search" placeholder="Zoek evenement of plaats" aria-label="Zoeken">
+   <select id="cat" aria-label="Soort evenement"><option value="">Alle soorten</option></select>
+  </div>
+ </div>
+</nav>
+<main class="band"><div class="wrap" id="list"><p class="empty">Evenementen laden…</p></div></main>
+<footer class="band">
+ <div class="wrap">
+  <p id="upd">Bijgewerkt: –</p>
+  <p>Foto's en informatie komen van de websites van de organisatoren; elke kaart linkt naar de bron. Klopt er iets niet? Kijk altijd even op de site van de organisator.</p>
+ </div>
+</footer>
+<script>
+{
+const TOWNS=['Alle','Zutphen','Warnsveld','Vorden','Baak','Steenderen','Voorst','Eefde','Gorssel','Vierakker','Wichmond','Brummen','Bronkhorst','Kranenburg','Almen','Halle','Hengelo','Keijenborg','Toldijk'];
+const MON=['jan','feb','mrt','apr','mei','jun','jul','aug','sep','okt','nov','dec'];
+const MONL=['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'];
+const DAY=['zo','ma','di','wo','do','vr','za'];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const t=new Date();const today=new Date(t.getFullYear(),t.getMonth(),t.getDate());
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch{return ''}};
+const CATS=['Museum','Muziek','Theater','Kerst','Kinderen','Wandelen','Sport','Lezing','Workshop','Markt','Beurs','Feest','Overig'];
+const cat=e=>{const c=e.category==='Kerstmarkt'?'Kerst':e.category;return CATS.includes(c)?c:'Overig'};
+const catClass=e=>'c-'+cat(e).toLowerCase();
+let towns=new Set(),q='',kind='',events=[],lastTap={t:'',at:0};
+try{localStorage.removeItem('towns');localStorage.removeItem('town')}catch{}
+const chips=document.getElementById('chips'),list=document.getElementById('list');
+function drawChips(){if(!chips.firstElementChild)chips.innerHTML=TOWNS.map(n=>`<button type="button" data-t="${n}">${n}</button>`).join('');for(const b of chips.children){const n=b.dataset.t;b.setAttribute('aria-pressed',String(n==='Alle'?towns.size===0:towns.has(n)))}}
+const andList=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' en '+a[a.length-1];
+function card(e){
+ const s=pd(e.start),en=pd(e.end||e.start);
+ const multi=en>s;
+ const isNew=e.added&&(today-pd(e.added))<=2*864e5;
+ const when=multi?`${DAY[s.getDay()]} ${s.getDate()} ${MON[s.getMonth()]} t/m ${DAY[en.getDay()]} ${en.getDate()} ${MON[en.getMonth()]}`:`${DAY[s.getDay()]} ${s.getDate()} ${MONL[s.getMonth()]} ${s.getFullYear()}`;
+ const img=e.image?`<img src="${esc(e.image)}" alt="${esc(e.title)}" loading="lazy">`:`<div class="fb">${esc(e.town)}</div>`;
+ return `<article>
+  <div class="ph">${img}<div class="date"><b>${s.getDate()}</b><span>${MON[s.getMonth()]}</span></div>${isNew?'<span class="new">Nieuw</span>':''}</div>
+  <div class="bd">
+   <span class="lbl ${catClass(e)}">${esc(cat(e))}</span>
+   <h3 class="clamp" title="${esc(e.title)}">${esc(e.title)}</h3>
+   <div class="meta"><span title="${esc(e.town)} · ${esc(e.venue)}"><strong>${esc(e.town)}</strong> · ${esc(e.venue)}</span><span title="${when} · ${esc(e.time)}">${when} · ${esc(e.time)}</span></div>
+   <p class="clamp" title="${esc(e.summary)}">${esc(e.summary)}</p>
+   <div class="cta"><a class="go" href="${esc(e.source||e.url)}" target="_blank" rel="noopener">Bron: ${esc(host(e.source||e.url))}</a>
+   <span class="src"><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(host(e.url))}</a></span></div>
+  </div></article>`;
+}
+function draw(){
+ const k=q.toLowerCase();
+ const xs=events.filter(e=>pd(e.end||e.start)>=today&&(!towns.size||towns.has(e.town))&&(!kind||cat(e)===kind)&&(!k||(e.title+' '+e.venue+' '+e.town+' '+cat(e)+' '+e.summary).toLowerCase().includes(k))).sort((a,b)=>a.start.localeCompare(b.start)||a.title.localeCompare(b.title));
+ if(!xs.length){list.innerHTML=`<p class="empty">Geen komende evenementen gevonden${towns.size?' in '+esc(andList([...towns])):''}. Probeer een ander dorp of zoekwoord.</p>`;return}
+ const g={};for(const e of xs){const s=pd(e.start);const d=s<today?today:s;const key=MONL[d.getMonth()]+' '+d.getFullYear();(g[key]=g[key]||[]).push(e)}
+ const head=`<p class="count">${xs.length} ${xs.length===1?'evenement':'evenementen'}${towns.size?' in '+esc(andList([...towns])):''}</p>`;
+ list.innerHTML=head+Object.entries(g).map(([m,es])=>`<h2>${m[0].toUpperCase()+m.slice(1)}</h2><div class="grid">${es.map(card).join('')}</div>`).join('');
+}
+chips.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;const n=b.dataset.t;if(n===lastTap.t&&ev.timeStamp-lastTap.at<350)return;lastTap={t:n,at:ev.timeStamp};if(n==='Alle')towns.clear();else if(towns.has(n))towns.delete(n);else towns.add(n);drawChips();draw()});
+document.getElementById('q').addEventListener('input',ev=>{q=ev.target.value;draw()});
+const sel=document.getElementById('cat');
+sel.addEventListener('change',ev=>{kind=ev.target.value;draw()});
+drawChips();
+fetch('events.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+ events=Array.isArray(d.events)?d.events:[];
+ const used=new Set(events.filter(e=>pd(e.end||e.start)>=today).map(cat));
+ sel.insertAdjacentHTML('beforeend',CATS.filter(c=>used.has(c)).map(c=>`<option value="${c}">${c}</option>`).join(''));
+ if(d.updated){const u=new Date(d.updated);document.getElementById('upd').textContent='Bijgewerkt: '+u.toLocaleString('nl-NL',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}
+ draw();
+}).catch(()=>{list.innerHTML='<p class="empty">De evenementen konden niet worden geladen.</p>'});
+}
+</script>
+</body>
+</html>
