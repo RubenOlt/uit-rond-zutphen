@@ -137,12 +137,16 @@ try{localStorage.removeItem('towns');localStorage.removeItem('town')}catch{}
 const chips=document.getElementById('chips'),list=document.getElementById('list');
 function drawChips(){if(!chips.firstElementChild)chips.innerHTML=TOWNS.map(n=>`<button type="button" data-t="${n}">${n}</button>`).join('');for(const b of chips.children){const n=b.dataset.t;b.setAttribute('aria-pressed',String(n==='Alle'?towns.size===0:towns.has(n)))}}
 const andList=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' en '+a[a.length-1];
+// Default image per town: img/standaard/<town>.jpg, used when an event has no (working) photo.
+// If that file does not exist either, the card shows a coloured block with the town name.
+const townImg=n=>'img/standaard/'+String(n??'').toLowerCase()+'.jpg';
+list.addEventListener('error',ev=>{const i=ev.target;if(i.tagName!=='IMG')return;const n=i.dataset.town,std=townImg(n);if(i.getAttribute('src')!==std){i.alt=n;i.src=std;return}const d=document.createElement('div');d.className='fb';d.textContent=n;i.replaceWith(d)},true);
 function card(e){
  const s=pd(e.start),en=pd(e.end||e.start);
  const multi=en>s;
  const isNew=e.added&&(today-pd(e.added))<=2*864e5;
  const when=multi?`${DAY[s.getDay()]} ${s.getDate()} ${MON[s.getMonth()]} t/m ${DAY[en.getDay()]} ${en.getDate()} ${MON[en.getMonth()]}`:`${DAY[s.getDay()]} ${s.getDate()} ${MONL[s.getMonth()]} ${s.getFullYear()}`;
- const img=e.image?`<img src="${esc(e.image)}" alt="${esc(e.title)}" loading="lazy">`:`<div class="fb">${esc(e.town)}</div>`;
+ const img=`<img src="${esc(e.image||townImg(e.town))}" alt="${esc(e.image?e.title:e.town)}" data-town="${esc(e.town)}" loading="lazy">`;
  return `<article>
   <div class="ph">${img}<div class="date"><b>${s.getDate()}</b><span>${MON[s.getMonth()]}</span></div>${isNew?'<span class="new">Nieuw</span>':''}</div>
   <div class="bd">
