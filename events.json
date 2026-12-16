@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:21:56+01:00",
+ "updated": "2026-12-16T15:31:02+01:00",
  "events": [
   {
    "id": "zutphen-witte-wieven-expositie-2026-10-18",
@@ -98,6 +98,22 @@
    "added": "2026-12-14"
   },
   {
+   "id": "zutphen-colourful-world-2026-12-05",
+   "title": "Colourful World – Caribische kunst",
+   "town": "Zutphen",
+   "category": "Museum",
+   "start": "2026-12-05",
+   "end": "2027-02-21",
+   "time": "Tijdens openingstijden",
+   "venue": "Museum Henriette Polak",
+   "summary": "Hoogtepunten uit de verzameling moderne en hedendaagse Caribische kunst van Jan Gulmans, met werk van onder anderen Felix de Rooy en Yubi Kirindongo. Slavernijverleden, kolonialisme en identiteit zijn belangrijke thema's.",
+   "image": "img/zutphen-colourful-world-2026-12-05.jpg",
+   "url": "https://museazutphen.nl/tentoonstellingen/colourful-world/",
+   "linkLabel": "Website Musea Zutphen",
+   "source": "https://museazutphen.nl/agenda/",
+   "added": "2026-12-16"
+  },
+  {
    "id": "kranenburg-kerstreis-door-afrika-2026-12-06",
    "title": "Kerstreis door Afrika – kerstgroepen",
    "town": "Kranenburg",
@@ -192,6 +208,38 @@
    "linkLabel": "Bekijk op Meedoen in Bronckhorst",
    "source": "https://www.meedoeninbronckhorst.nl/is/product/171459/327384/filmvoorstelling-the-choral",
    "added": "2026-12-14"
+  },
+  {
+   "id": "vorden-film-celle-que-vous-croyez-2026-12-17",
+   "title": "Filmclub: Celle que vous croyez",
+   "town": "Vorden",
+   "category": "Theater",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "time": "20:00 – 22:00",
+   "venue": "Kulturhus Vorden, oude raadszaal",
+   "summary": "De filmclub draait een Frans romantisch drama uit 2019 waarin Juliette Binoche als vijftiger online een jongere vrouw speelt en verstrikt raakt in haar leugen. De entree is 5 euro, graag contant en gepast.",
+   "image": "img/vorden-film-celle-que-vous-croyez-2026-12-17.jpg",
+   "url": "https://kulturhusvorden.nl/events/franse-romantische-film/",
+   "linkLabel": "Website Kulturhus Vorden",
+   "source": "https://kulturhusvorden.nl/evenementen-agenda",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "zutphen-boeing-boeing-2026-12-17",
+   "title": "Boeing Boeing – komedie",
+   "town": "Zutphen",
+   "category": "Theater",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "time": "20:15",
+   "venue": "Theater Hanzehof, Theaterzaal",
+   "summary": "Eva houdt er drie piloten als minnaars op na, tot vertragingen en een storm haar strakke schema in de war gooien. Jon van Eerd regisseert deze bewerking van de bekende komedie, met onder anderen Loiza Lamers.",
+   "image": "img/zutphen-boeing-boeing-2026-12-17.webp",
+   "url": "https://hanzehof.nl/nl/voorstelling/boeing-boeing/",
+   "linkLabel": "Website Theater Hanzehof",
+   "source": "https://hanzehof.nl/nl/programma/",
+   "added": "2026-12-16"
   },
   {
    "id": "hengelo-kerstmarkt-2026-12-18",
@@ -304,6 +352,22 @@
    "linkLabel": "Website Theater Onder de Molen",
    "source": "https://www.achterhoekagenda.nl/agenda/2026/12/18/theaterconcert-dick-van-altena-564656",
    "added": "2026-12-14"
+  },
+  {
+   "id": "vorden-fado-gracias-garcia-2026-12-18",
+   "title": "Fadoconcert 'Gracias Garcia'",
+   "town": "Vorden",
+   "category": "Muziek",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "time": "20:00",
+   "venue": "Huiskamertheater De Wisseling",
+   "summary": "Wieke Garcia vertelt en zingt over opgroeien met twee culturen en het gemis van haar Spaanse vader, begeleid door pianiste Marieke Snijders. Toegang kost 15 euro inclusief een drankje; reserveren kan bij het theater.",
+   "image": "img/vorden-fado-gracias-garcia-2026-12-18.jpg",
+   "url": "https://vorden.nl/Huiskamertheater-De-Wisseling",
+   "linkLabel": "Bekijk in de agenda",
+   "source": "https://vorden.nl/Evenementen",
+   "added": "2026-12-16"
   },
   {
    "id": "almen-kerstconcert-collegium-vocale-2026-12-19",
@@ -432,6 +496,22 @@
    "linkLabel": "Website Theater Hanzehof",
    "source": "https://thelistaccess.nl/events/vroegzat-theater-hanzehof-buitensocieteit-2026-12-19",
    "added": "2026-12-14"
+  },
+  {
+   "id": "brummen-kerstconcert-phoenix-swingfun-2026-12-19",
+   "title": "Kerstconcert Phoenix en SwingFun",
+   "town": "Brummen",
+   "category": "Muziek",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "time": "20:00",
+   "venue": "Oude of Pancratiuskerk",
+   "summary": "Vrouwenkoor Phoenix en popkoor SwingFun uit Warnsveld zingen een gevarieerd kerstprogramma, deels samen met het publiek. Kaarten kosten 12,50 euro en zijn alleen contant te betalen; kinderen tot en met 12 jaar mogen gratis mee.",
+   "image": "img/brummen-kerstconcert-phoenix-swingfun-2026-12-19.jpg",
+   "url": "https://brummencultuur.nl/agenda/muziek/kerstconcert-phoenix-en-swingfun",
+   "linkLabel": "Website Brummen Cultuur",
+   "source": "https://brummencultuur.nl/agenda",
+   "added": "2026-12-16"
   },
   {
    "id": "baak-weihnachtsoratorium-2026-12-20",
@@ -738,6 +818,22 @@
    "added": "2026-12-14"
   },
   {
+   "id": "zutphen-inloopatelier-recycle-art-2026-12-23",
+   "title": "Inloopatelier Recycle Art",
+   "town": "Zutphen",
+   "category": "Museum",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "time": "14:00 – 15:30",
+   "venue": "Het Auditorium, 's Gravenhof 4",
+   "summary": "Maak van plastic afval een zeemonster, palmboom of kerstbal, geïnspireerd op kunstenaars uit de tentoonstelling Colourful World. Meedoen is gratis en zonder aanmelden; kinderen onder de 6 jaar komen liefst met een begeleider.",
+   "image": "img/zutphen-inloopatelier-recycle-art-2026-12-23.jpg",
+   "url": "https://museazutphen.nl/agenda/inloopatelier-recycle-art/",
+   "linkLabel": "Website Musea Zutphen",
+   "source": "https://museazutphen.nl/agenda/",
+   "added": "2026-12-16"
+  },
+  {
    "id": "brummen-kerstborrel-vroolijke-frans-2026-12-24",
    "title": "Kerstborrel met And Many More",
    "town": "Brummen",
@@ -962,6 +1058,22 @@
    "added": "2026-12-14"
   },
   {
+   "id": "zutphen-literair-nachtcafe-2026-12-28",
+   "title": "Literair nachtcafé in Luxor",
+   "town": "Zutphen",
+   "category": "Lezing",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "time": "21:45",
+   "venue": "Luxor Zutphen, theatercafé, Houtmarkt 64",
+   "summary": "Ruim een dozijn voordragers, onder wie Ingrid van der Graaf en H.C. ten Berge, brengt tijdgedichten uit alle tijden. De avond in het theatercafé is gratis toegankelijk.",
+   "image": "img/zutphen-literair-nachtcafe-2026-12-28.jpg",
+   "url": "https://luxorzutphen.nl/films/literair-nachtcafe/",
+   "linkLabel": "Website Luxor Zutphen",
+   "source": "https://uitzutphen.com/events/",
+   "added": "2026-12-16"
+  },
+  {
    "id": "gorssel-lezing-bud-wichers-2026-12-29",
    "title": "Lezing Bud Wichers: 'Hoe overleef ik 2027?'",
    "town": "Gorssel",
@@ -1138,6 +1250,22 @@
    "added": "2026-12-14"
   },
   {
+   "id": "zutphen-nieuwjaarsconcert-imperfeckt-2027-01-02",
+   "title": "Nieuwjaarsconcert Imperfeckt",
+   "town": "Zutphen",
+   "category": "Muziek",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "time": "17:00",
+   "venue": "Luxor Zutphen, theatercafé, Houtmarkt 64",
+   "summary": "De Zutphense rockband Imperfeckt speelt eigen Engelstalige nummers over liefde en het dagelijks leven, met een knipoog naar de jaren 60 en 70. De entree is gratis, een vrijwillige bijdrage mag.",
+   "image": "img/zutphen-nieuwjaarsconcert-imperfeckt-2027-01-02.jpg",
+   "url": "https://luxorzutphen.nl/films/nieuwjaarsconcert-imperfeckt/",
+   "linkLabel": "Website Luxor Zutphen",
+   "source": "https://uitzutphen.com/events/",
+   "added": "2026-12-16"
+  },
+  {
    "id": "vorden-kasteelcross-2027-01-03",
    "title": "Kasteelcross Vorden",
    "town": "Vorden",
@@ -1170,6 +1298,22 @@
    "added": "2026-12-14"
   },
   {
+   "id": "zutphen-de-verleiders-2027-01-07",
+   "title": "De Verleiders – Zoek Dekking!",
+   "town": "Zutphen",
+   "category": "Theater",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "time": "20:15",
+   "venue": "Theater Hanzehof, Theaterzaal",
+   "summary": "De Verleiders nemen met satire en scherpe dialogen de wereld van pensioenen en verzekeringen onder de loep. Centraal staat de vraag wie het risico draagt en wie eraan verdient.",
+   "image": "img/zutphen-de-verleiders-2027-01-07.jpg",
+   "url": "https://hanzehof.nl/nl/voorstelling/de-verleiders-701/",
+   "linkLabel": "Website Theater Hanzehof",
+   "source": "https://hanzehof.nl/nl/programma/",
+   "added": "2026-12-16"
+  },
+  {
    "id": "vorden-yara-beeks-2027-01-08",
    "title": "Yara Beeks & Band – countrymuziek",
    "town": "Vorden",
@@ -1184,6 +1328,38 @@
    "linkLabel": "Website Theater Onder de Molen",
    "source": "https://vorden.nl/Theater-onder-de-molen,Yara",
    "added": "2026-12-14"
+  },
+  {
+   "id": "toldijk-planetarium-publieksavond-2027-01-08",
+   "title": "Open avond Achterhoeks Planetarium",
+   "town": "Toldijk",
+   "category": "Kinderen",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "time": "Zie website",
+   "venue": "Achterhoeks Planetarium, Hoogstraat",
+   "summary": "Bekijk sterren en planeten in het zelfgebouwde planetarium van Henk Olthof, die er ruim 35 jaar aan werkte. Ook bij bewolkt weer is er genoeg te zien; meld je vooraf aan.",
+   "image": "img/toldijk-planetarium-publieksavond-2027-01-08.jpg",
+   "url": "https://www.achterhoeksplanetarium.nl/",
+   "linkLabel": "Website Achterhoeks Planetarium",
+   "source": "https://totslotinbronckhorst.nl/Open-Achterhoeks-Planetarium",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "zutphen-nabil-2027-01-08",
+   "title": "Nabil – Daar is hij weer!",
+   "town": "Zutphen",
+   "category": "Theater",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "time": "20:15",
+   "venue": "Theater Hanzehof, Theaterzaal",
+   "summary": "Cabaretier Nabil Aoulad Ayad staat na een tijd van afwezigheid weer in het theater. Hij brengt een avond met typetjes, muziek en observaties over herkenbare situaties.",
+   "image": "img/zutphen-nabil-2027-01-08.jpg",
+   "url": "https://hanzehof.nl/nl/voorstelling/nabil-0801/",
+   "linkLabel": "Website Theater Hanzehof",
+   "source": "https://hanzehof.nl/nl/programma/",
+   "added": "2026-12-16"
   },
   {
    "id": "gorssel-workshop-nordic-walking-2027-01-09",
@@ -1234,6 +1410,22 @@
    "added": "2026-12-14"
   },
   {
+   "id": "baak-dikke-dames-schilderen-2027-01-09",
+   "title": "Workshop Dikke Dames schilderen",
+   "town": "Baak",
+   "category": "Workshop",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "time": "13:30 – 16:00",
+   "venue": "Mimpi-ARt, Zutphen-Emmerikseweg 103B",
+   "summary": "Schilder onder begeleiding van kunstenaar Arjen Vonk je eigen dikke dame, in een stijl en situatie die je zelf kiest. Deelname kost 47,50 euro inclusief doek, verf en koffie of thee; vooraf reserveren.",
+   "image": "img/baak-dikke-dames-schilderen-2027-01-09.jpg",
+   "url": "https://www.mimpi-art.nl/",
+   "linkLabel": "Website Mimpi-ARt",
+   "source": "https://www.achterhoekagenda.nl/agenda/2027/1/9/workshop-dikke-dames-schilderen-in-baak-566790",
+   "added": "2026-12-16"
+  },
+  {
    "id": "eefde-nieuwjaarsconcert-2027-01-10",
    "title": "Nieuwjaarsconcert",
    "town": "Eefde",
@@ -1280,6 +1472,38 @@
    "linkLabel": "Website Theater Hanzehof",
    "source": "https://hanzehof.nl/nl/voorstelling/jeugdorkest-nederland-1001/",
    "added": "2026-12-14"
+  },
+  {
+   "id": "vorden-niej-joar-winnen-verdwaald-2027-01-10",
+   "title": "'Niej joar winnen' met Verdwaald",
+   "town": "Vorden",
+   "category": "Feest",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "time": "15:00 – 19:00",
+   "venue": "Kulturhus Vorden",
+   "summary": "Proost met familie, vrienden en buren op het nieuwe jaar, met live covers uit de jaren 60, 70 en 80 door de band Verdwaald. De middag is gratis en bedoeld voor iedereen vanaf 18 jaar.",
+   "image": "img/vorden-niej-joar-winnen-verdwaald-2027-01-10.jpg",
+   "url": "https://kulturhusvorden.nl/events/nie-joar-winnen-met-live-muziek-van-verdwaald/",
+   "linkLabel": "Website Kulturhus Vorden",
+   "source": "https://kulturhusvorden.nl/evenementen-agenda",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "zutphen-de-verbouwing-2027-01-13",
+   "title": "De Verbouwing (try-out)",
+   "town": "Zutphen",
+   "category": "Theater",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "time": "20:15",
+   "venue": "Theater Hanzehof, Theaterzaal",
+   "summary": "Thriller naar het boek van Saskia Noort, met Isa Hoes als plastisch chirurg wier ogenschijnlijk perfecte leven instort. Als ze hulp aanneemt van haar ex, raakt ze verstrikt in leugens en verraad.",
+   "image": "img/zutphen-de-verbouwing-2027-01-13.jpg",
+   "url": "https://hanzehof.nl/nl/voorstelling/de-verbouwing/",
+   "linkLabel": "Website Theater Hanzehof",
+   "source": "https://hanzehof.nl/nl/programma/",
+   "added": "2026-12-16"
   },
   {
    "id": "voorst-doorstapwandeling-de-hoven-2027-01-17",
@@ -1344,6 +1568,22 @@
    "linkLabel": "Bekijk op Meedoen in Bronckhorst",
    "source": "https://www.meedoeninbronckhorst.nl/is/product/173667/327384/filmvoorstelling-calle-malaga",
    "added": "2026-12-14"
+  },
+  {
+   "id": "vorden-taxatiedag-boeken-en-rust-2027-01-21",
+   "title": "Taxatiedag bij Boeken en Rust",
+   "town": "Vorden",
+   "category": "Overig",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "time": "10:00 – 17:30",
+   "venue": "Boeken en Rust, Burgemeester Galleestraat 36",
+   "summary": "Registertaxateur Arne Bonsaksen bekijkt gratis enkele van je kunstvoorwerpen, zoals schilderijen, zilver of porselein. Meld je vooraf aan in de winkel of per mail voor een tijdslot.",
+   "image": "img/vorden-taxatiedag-boeken-en-rust-2027-01-21.jpg",
+   "url": "https://www.achterhoekagenda.nl/agenda/2027/1/21/taxatiedag-bij-boeken-en-rust-in-vorden-567391",
+   "linkLabel": "Bekijk in de agenda",
+   "source": "https://www.achterhoekagenda.nl/vorden",
+   "added": "2026-12-16"
   },
   {
    "id": "eefde-vollemaanwandeling-2027-01-22",
