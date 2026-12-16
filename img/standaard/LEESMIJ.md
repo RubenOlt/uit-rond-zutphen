@@ -7,4 +7,4 @@ Een evenement zonder eigen foto toont de afbeelding van zijn plaats uit deze map
 - Gebruik alleen eigen foto's of tekeningen: deze map is openbaar.
 
 Bestandsnamen (precies zo, kleine letters):
-zutphen.jpg, warnsveld.jpg, vorden.jpg, baak.jpg, steenderen.jpg, voorst.jpg, eefde.jpg, gorssel.jpg, vierakker.jpg, wichmond.jpg, brummen.jpg, bronkhorst.jpg, kranenburg.jpg, almen.jpg, halle.jpg, hengelo.jpg, keijenborg.jpg, toldijk.jpg
+zutphen.jpg, warnsveld.jpg, vorden.jpg, baak.jpg, steenderen.jpg, voorst.jpg, eefde.jpg, gorssel.jpg, wichmond-vierakker.jpg, brummen.jpg, bronkhorst.jpg, kranenburg.jpg, almen.jpg, halle.jpg, hengelo.jpg, keijenborg.jpg, toldijk.jpg
