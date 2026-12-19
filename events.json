@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T22:37:27+01:00",
+  "updated": "2026-12-19T22:41:57+01:00",
   "events": [
     {
       "id": "zutphen-witte-wieven-expositie-2026-10-18",
@@ -1312,6 +1312,22 @@
       "linkLabel": "Website 't Warnshuus",
       "source": "https://www.warnshuus.nl/19377/agenda/muziekcafe-multiinstrumentalist-luuk-lenders",
       "added": "2026-12-14"
+    },
+    {
+      "id": "wichmond-winterse-yin-yoga-2027-01-10",
+      "title": "Winterse Yin Yoga",
+      "town": "Wichmond-Vierakker",
+      "category": "Workshop",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "time": "10:00 – 11:30",
+      "venue": "Plek voor Bevrijding, Lankhorsterstraat 4, Wichmond",
+      "summary": "Een rustige yin-yogales van Carlijn Assink om in de winter te vertragen en tot rust te komen. Na afloop drink je samen winterse thee; er is plek voor maximaal 10 mensen.",
+      "image": "img/wichmond-winterse-yin-yoga-2027-01-10.jpg",
+      "url": "https://hipsy.nl/event/278249-winterse-yin-yoga",
+      "linkLabel": "Bekijk op Hipsy",
+      "source": "https://wichmondvierakker.nl/winterse-yin-yoga-plek-voor-bevrijding/",
+      "added": "2026-12-19"
     },
     {
       "id": "zutphen-jeugdorkest-nederland-2027-01-10",
