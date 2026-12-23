@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:18:37+01:00",
+  "updated": "2026-12-23T20:08:22+01:00",
   "events": [
     {
       "id": "zutphen-witte-wieven-expositie-2026-10-18",
@@ -226,22 +226,6 @@
       "added": "2026-12-14"
     },
     {
-      "id": "gorssel-midwinter-bosbad-2026-12-21",
-      "title": "Midwinter Bosbad op de Gorsselse Heide",
-      "town": "Gorssel",
-      "category": "Overig",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "time": "10:30 – 13:00",
-      "venue": "Gorsselse Heide, Elzerdijk, Joppe",
-      "summary": "In een kleine groep beleef je rustig en met al je zintuigen het winterbos, weg van de drukte aan het einde van het jaar. Het bosbad sluit af met thee en iets lekkers; meedoen kost € 35.",
-      "image": "img/gorssel-midwinter-bosbad-2026-12-21.jpg",
-      "url": "https://dichtbijjenatuur.nl/?page_id=349#data",
-      "linkLabel": "Website Dichtbij je natuur",
-      "source": "https://www.inzutphen.nl/nl/uitagenda/alle-evenementen/26348112/midwinter-bosbad",
-      "added": "2026-12-15"
-    },
-    {
       "id": "zutphen-kerstvakantieactiviteiten-jongeren-2026-12-21",
       "title": "Gratis kerstvakantieactiviteiten voor jongeren",
       "town": "Zutphen",
@@ -256,38 +240,6 @@
       "linkLabel": "Bekijk in de agenda",
       "source": "https://www.inzutphen.nl/nl/uitagenda/alle-evenementen/1218153108/kerstvakantieactiviteiten",
       "added": "2026-12-21"
-    },
-    {
-      "id": "zutphen-de-gouden-draad-2026-12-22",
-      "title": "De Gouden Draad – wintervertelling",
-      "town": "Zutphen",
-      "category": "Theater",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "time": "19:30 – 21:00",
-      "venue": "Levenskracht Centrum, Nieuwstad 37",
-      "summary": "Een avond met een winterverhaal, livemuziek en het oude ambacht van weven. Wie wil maakt tijdens het luisteren zelf een klein weefwerk; ervaring is niet nodig en een kaartje kost € 25.",
-      "image": "img/zutphen-de-gouden-draad-2026-12-22.jpg",
-      "url": "https://www.parelverhalen.nl/wintervertelling2026",
-      "linkLabel": "Website Parelverhalen",
-      "source": "https://www.inzutphen.nl/nl/uitagenda/alle-evenementen/180821145/de-gouden-draad",
-      "added": "2026-12-15"
-    },
-    {
-      "id": "zutphen-de-notenkraker-2026-12-22",
-      "title": "De Notenkraker – International European Ballet Theatre",
-      "town": "Zutphen",
-      "category": "Theater",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "time": "20:15",
-      "venue": "Theater Hanzehof",
-      "summary": "Dertig dansers voeren het klassieke kerstballet op Tsjaikovski's muziek op, over Klara en haar notenkraker die na middernacht tot leven komt. Een avondvullende voorstelling in twee bedrijven die geschikt is voor het hele gezin.",
-      "image": "img/zutphen-de-notenkraker-2026-12-22.jpg",
-      "url": "https://hanzehof.nl/nl/voorstelling/de-notenkraker/",
-      "linkLabel": "Website Theater Hanzehof",
-      "source": "https://hanzehof.nl/nl/voorstelling/de-notenkraker/",
-      "added": "2026-12-14"
     },
     {
       "id": "baak-kerst-marlies-claasen-2026-12-23",
@@ -336,6 +288,22 @@
       "linkLabel": "Website Musea Zutphen",
       "source": "https://museazutphen.nl/agenda/",
       "added": "2026-12-16"
+    },
+    {
+      "id": "warnsveld-expositie-anita-van-brederode-2026-12-23",
+      "title": "Anita van Brederode – Schilderen geeft energie",
+      "town": "Warnsveld",
+      "category": "Museum",
+      "start": "2026-12-23",
+      "end": "2026-12-31",
+      "time": "Dagelijks vrij toegankelijk",
+      "venue": "Zorg-wooncentrum Den Bouw, Abersonplein 9",
+      "summary": "Anita van Brederode toont in Den Bouw kleurrijk, figuratief schilderwerk in acryl met een losse toets. De expositie is nog tot en met 31 december gratis te bekijken.",
+      "image": "img/warnsveld-expositie-anita-van-brederode-2026-12-23.jpg",
+      "url": "https://www.inzutphen.nl/nl/uitagenda/alle-evenementen/1462703611/schilderen-geeft-mij-energie",
+      "linkLabel": "Bekijk in de agenda",
+      "source": "https://www.inzutphen.nl/nl/uitagenda/alle-evenementen/1462703611/schilderen-geeft-mij-energie",
+      "added": "2026-12-23"
     },
     {
       "id": "brummen-kerstborrel-vroolijke-frans-2026-12-24",
@@ -832,6 +800,22 @@
       "linkLabel": "Bekijk bij de KNWU",
       "source": "https://vorden.nl/Kasteelcross",
       "added": "2026-12-14"
+    },
+    {
+      "id": "vorden-winterwandeling-wildenborch-2027-01-03",
+      "title": "Winterwandeling Wildenborch",
+      "town": "Vorden",
+      "category": "Wandelen",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "time": "Start tussen 11:00 en 13:00",
+      "venue": "Kapel de Wildenborch, Kapelweg 1",
+      "summary": "Wandel zo’n 7 of 14 kilometer door de Wildenborch, met midwinterhoornblazers langs de route en erwtensoep. Inschrijven kan ter plekke: € 11 voor volwassenen en € 5 voor kinderen t/m 12 jaar.",
+      "image": null,
+      "url": "https://www.achterhoekagenda.nl/agenda/2027/1/3/winterwandeling-wildenborch-567895",
+      "linkLabel": "Bekijk in de agenda",
+      "source": "https://www.achterhoekagenda.nl/agenda/2027/1/3/winterwandeling-wildenborch-567895",
+      "added": "2026-12-23"
     },
     {
       "id": "gorssel-kunstcafe-udo-prinsen-2027-01-05",
@@ -1442,6 +1426,22 @@
       "added": "2026-12-14"
     },
     {
+      "id": "toldijk-planetarium-publieksavond-2027-01-22",
+      "title": "Open avond Achterhoeks Planetarium",
+      "town": "Toldijk",
+      "category": "Kinderen",
+      "start": "2027-01-22",
+      "end": "2027-01-22",
+      "time": "Zie website",
+      "venue": "Achterhoeks Planetarium, Hoogstraat",
+      "summary": "Bekijk sterren en planeten in het zelfgebouwde planetarium van Henk Olthof, die er ruim 35 jaar aan werkte. Ook bij bewolkt weer is er genoeg te zien; meld je vooraf aan.",
+      "image": "img/toldijk-planetarium-publieksavond-2027-01-22.jpg",
+      "url": "https://www.achterhoeksplanetarium.nl/",
+      "linkLabel": "Website Achterhoeks Planetarium",
+      "source": "https://totslotinbronckhorst.nl/Open-Achterhoeks-Planetarium",
+      "added": "2026-12-23"
+    },
+    {
       "id": "vierakker-dorpsleven-dinie-hiddink-2027-01-23",
       "title": "Verleden Dorpsleven & Ode aan Dinie Hiddink",
       "town": "Wichmond-Vierakker",
@@ -1666,6 +1666,22 @@
       "added": "2026-12-21"
     },
     {
+      "id": "zutphen-dichter-bij-mij-2027-01-29",
+      "title": "Dichter bij mij – ontmoeting op de grens",
+      "town": "Zutphen",
+      "category": "Workshop",
+      "start": "2027-01-29",
+      "end": "2027-01-30",
+      "time": "Vr 13:00 t/m za 16:30",
+      "venue": "Ruimte voor Verwondering, Paulus Potterstraat 12",
+      "summary": "Tweedaagse met Sara Geerken en Hannemiek van Helsdingen over dicht bij jezelf blijven in contact met anderen. Je werkt onder meer met stembevrijding en expressie; deelname kost € 295, of € 250 in de voorverkoop.",
+      "image": "img/zutphen-dichter-bij-mij-2027-01-29.jpg",
+      "url": "https://hipsy.nl/event/207967-dichter-bij-mij-ontmoeting-op-de-grens-tweedaagse",
+      "linkLabel": "Bekijk op Hipsy",
+      "source": "https://www.inzutphen.nl/nl/uitagenda/alle-evenementen/955350555/dichter-bij-mij-ontmoeting-op-de-grens",
+      "added": "2026-12-23"
+    },
+    {
       "id": "hengelo-com-cobre-vps-kek-2027-01-30",
       "title": "Com Cobre koperblazers en VPS KeK",
       "town": "Hengelo",
@@ -1746,6 +1762,22 @@
       "added": "2026-12-20"
     },
     {
+      "id": "gorssel-verzamelbeurs-2027-01-30",
+      "title": "Verzamelbeurs in ’t Trefpunt",
+      "town": "Gorssel",
+      "category": "Beurs",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "time": "10:00 – 14:00",
+      "venue": "’t Trefpunt, Molenweg 53-55",
+      "summary": "Snuffel tussen munten, postzegels en ansichtkaarten op de beurs van De Verzamelaar Midden Nederland. Je kunt je verzameling gratis laten taxeren; niet-leden betalen € 2,50 entree.",
+      "image": "img/gorssel-verzamelbeurs-2027-01-30.jpg",
+      "url": "https://gorssel.nl/agenda/detail/event/4154:verzamelbeurs",
+      "linkLabel": "Bekijk in de agenda",
+      "source": "https://gorssel.nl/agenda/detail/event/4154:verzamelbeurs",
+      "added": "2026-12-23"
+    },
+    {
       "id": "brummen-coloquio-6-2027-01-31",
       "title": "Podium Kamermuziek: Coloquio 6",
       "town": "Brummen",
@@ -1768,7 +1800,7 @@
       "category": "Sport",
       "start": "2027-01-31",
       "end": "2027-01-31",
-      "time": "Zie website",
+      "time": "10:00 – 13:00",
       "venue": "Start en finish bij De Vroolijke Frans, Oeken",
       "summary": "Een kleinschalige hardloopwedstrijd door het landschap van Oeken en Brummen, met afstanden van een kinderloop tot een halve marathon. Inschrijven kan via de website van de organisatie.",
       "image": "img/rondje-oeken.webp",
@@ -1824,6 +1856,22 @@
       "linkLabel": "Website Hanzehof",
       "source": "https://hanzehof.nl/nl/voorstelling/bkkers--try-out/",
       "added": "2026-12-19"
+    },
+    {
+      "id": "toldijk-planetarium-publieksavond-2027-02-05",
+      "title": "Open avond Achterhoeks Planetarium",
+      "town": "Toldijk",
+      "category": "Kinderen",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "time": "Zie website",
+      "venue": "Achterhoeks Planetarium, Hoogstraat",
+      "summary": "Bekijk sterren en planeten in het zelfgebouwde planetarium van Henk Olthof, die er ruim 35 jaar aan werkte. Ook bij bewolkt weer is er genoeg te zien; meld je vooraf aan.",
+      "image": "img/toldijk-planetarium-publieksavond-2027-02-05.jpg",
+      "url": "https://www.achterhoeksplanetarium.nl/",
+      "linkLabel": "Website Achterhoeks Planetarium",
+      "source": "https://totslotinbronckhorst.nl/Open-Achterhoeks-Planetarium",
+      "added": "2026-12-23"
     },
     {
       "id": "zutphen-pubquiz-ladies-circle-2027-02-06",
@@ -1922,6 +1970,22 @@
       "added": "2026-12-14"
     },
     {
+      "id": "zutphen-rob-scheepers-2027-02-11",
+      "title": "Rob Scheepers – Scheepers op z’n scherpst",
+      "town": "Zutphen",
+      "category": "Theater",
+      "start": "2027-02-11",
+      "end": "2027-02-11",
+      "time": "20:15",
+      "venue": "Theater Hanzehof, Zutphen",
+      "summary": "Cabaretier Rob Scheepers speelt zijn voorstelling Scheepers op z’n scherpst in de Hanzehof. Kaarten kosten € 28.",
+      "image": "img/zutphen-rob-scheepers-2027-02-11.webp",
+      "url": "https://hanzehof.nl/nl/voorstelling/rob-scheepers-1102/",
+      "linkLabel": "Website Theater Hanzehof",
+      "source": "https://hanzehof.nl/nl/voorstelling/rob-scheepers-1102/",
+      "added": "2026-12-23"
+    },
+    {
       "id": "brummen-darttoernooi-vroolijke-frans-2027-02-12",
       "title": "Darttoernooi De Vroolijke Frans",
       "town": "Brummen",
@@ -1970,6 +2034,22 @@
       "added": "2026-12-21"
     },
     {
+      "id": "vorden-taxatiedag-boeken-en-rust-2027-02-12",
+      "title": "Taxatiedag bij Boeken en Rust",
+      "town": "Vorden",
+      "category": "Overig",
+      "start": "2027-02-12",
+      "end": "2027-02-12",
+      "time": "10:00 – 17:30",
+      "venue": "Boeken en Rust, Burgemeester Galleestraat 36",
+      "summary": "Registertaxateur Arne Bonsaksen bekijkt gratis enkele van je kunstvoorwerpen, zoals schilderijen, zilver of porselein. Meld je vooraf aan voor een tijdslot.",
+      "image": "img/vorden-taxatiedag-boeken-en-rust-2027-02-12.jpg",
+      "url": "https://www.achterhoekagenda.nl/agenda/2027/2/12/taxatiedag-bij-boeken-en-rust-in-vorden-567392",
+      "linkLabel": "Bekijk in de agenda",
+      "source": "https://www.achterhoekagenda.nl/agenda/2027/2/12/taxatiedag-bij-boeken-en-rust-in-vorden-567392",
+      "added": "2026-12-23"
+    },
+    {
       "id": "zutphen-film-gemeente-warnsveld-2027-02-13",
       "title": "Film: Gemeente Warnsveld",
       "town": "Zutphen",
@@ -2016,6 +2096,86 @@
       "linkLabel": "Website Musea Zutphen",
       "source": "https://museazutphen.nl/agenda/",
       "added": "2026-12-20"
+    },
+    {
+      "id": "warnsveld-bubbeltroubadours-2027-02-14",
+      "title": "Muziekcafé: Bubbeltroubadours",
+      "town": "Warnsveld",
+      "category": "Muziek",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "time": "14:00",
+      "venue": "’t Warnshuus, Dreiumme 43",
+      "summary": "De Bubbeltroubadours treden op zondagmiddag op in het Muziekcafé van ’t Warnshuus. De deur gaat om 14.00 uur open.",
+      "image": null,
+      "url": "https://www.warnshuus.nl/19481/agenda/muziekcafe-bubbeltroubadours",
+      "linkLabel": "Website ’t Warnshuus",
+      "source": "https://www.warnshuus.nl/19481/agenda/muziekcafe-bubbeltroubadours",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "zutphen-de-grote-dino-show-2027-02-14",
+      "title": "De Grote Dino Show – De Geheime Tijdmachine",
+      "town": "Zutphen",
+      "category": "Kinderen",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "time": "10:30 en 13:15",
+      "venue": "Theater Hanzehof, Theaterzaal",
+      "summary": "Ranger Judy vindt een geheime tijdmachine en komt samen met de kinderen in de zaal oog in oog te staan met dinosaurussen. Een interactieve familieshow met muziek; kaarten zijn er vanaf € 20.",
+      "image": "img/zutphen-de-grote-dino-show-2027-02-14.webp",
+      "url": "https://hanzehof.nl/nl/voorstelling/de-grote-dino-show-1402/",
+      "linkLabel": "Website Theater Hanzehof",
+      "source": "https://hanzehof.nl/nl/voorstelling/de-grote-dino-show-1402/",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "zutphen-ralph-van-raat-planets-2027-02-18",
+      "title": "Ralph van Raat – The Planets",
+      "town": "Zutphen",
+      "category": "Muziek",
+      "start": "2027-02-18",
+      "end": "2027-02-18",
+      "time": "19:30 – 22:00",
+      "venue": "Het Koelhuis",
+      "summary": "Pianist Ralph van Raat speelt The Planets van Gustav Holst in een zelden uitgevoerde pianoversie. Hij combineert de suite met bewerkingen van filmmuziek van John Williams, die door Holst werd geïnspireerd.",
+      "image": "img/zutphen-ralph-van-raat-planets-2027-02-18.png",
+      "url": "https://hetkoelhuis.nl/events/ralph-van-raat-the-planets/",
+      "linkLabel": "Website Het Koelhuis",
+      "source": "https://hetkoelhuis.nl/events/ralph-van-raat-the-planets/",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "hengelo-film-sentimental-value-2027-02-18",
+      "title": "Filmavond: Sentimental Value",
+      "town": "Hengelo",
+      "category": "Theater",
+      "start": "2027-02-18",
+      "end": "2027-02-18",
+      "time": "19:30 – 22:00",
+      "venue": "Bibliotheek Hengelo, Sterreweg 10",
+      "summary": "In deze film van Joachim Trier rouwen de zussen Agnes en Nora om hun moeder als hun vader na jaren weer opduikt. De ooit gevierde regisseur biedt Nora de hoofdrol in zijn nieuwe film aan.",
+      "image": "img/hengelo-film-sentimental-value-2027-02-18.jpg",
+      "url": "https://www.achterhoekagenda.nl/agenda/2027/2/18/filmvoorstelling-sentimental-value-567497",
+      "linkLabel": "Bekijk in de agenda",
+      "source": "https://www.achterhoekagenda.nl/agenda/2027/2/18/filmvoorstelling-sentimental-value-567497",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "brummen-film-the-quiet-girl-2027-02-18",
+      "title": "Filmhuis Boekensteun: The Quiet Girl",
+      "town": "Brummen",
+      "category": "Theater",
+      "start": "2027-02-18",
+      "end": "2027-02-18",
+      "time": "20:00 – 22:00",
+      "venue": "Bibliotheek Brummen",
+      "summary": "De negenjarige Cáit wordt naar een kinderloos echtpaar gestuurd in deze Ierstalige film naar een verhaal van Claire Keegan. Een kaartje kost € 7,50, donateurs betalen € 5.",
+      "image": "img/brummen-film-the-quiet-girl-2027-02-18.jpg",
+      "url": "https://brummencultuur.nl/agenda/film/filmhuis-boekensteun-02-27",
+      "linkLabel": "Website Brummen Cultuur",
+      "source": "https://brummencultuur.nl/agenda/film/filmhuis-boekensteun-02-27",
+      "added": "2026-12-23"
     }
   ]
 }
