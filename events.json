@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:08:22+01:00",
+  "updated": "2026-12-24T10:01:52+01:00",
   "events": [
     {
       "id": "zutphen-witte-wieven-expositie-2026-10-18",
@@ -210,22 +210,6 @@
       "added": "2026-12-19"
     },
     {
-      "id": "zutphen-kerstfestival-walburgiskerk-2026-12-19",
-      "title": "Kerstfestival Walburgiskerk",
-      "town": "Zutphen",
-      "category": "Kerst",
-      "start": "2026-12-19",
-      "end": "2026-12-23",
-      "time": "Kerk 11:00 – 17:00, programma vanaf 13:00",
-      "venue": "Walburgiskerk, Kerkhof 3",
-      "summary": "De kerk wordt vijf dagen lang gevuld met verlichte kerstbomen, kerststallen en brandende kaarsen in de kroonluchter, met 's middags muziek, verhalen en knutselen voor kinderen. In het weekend is er ook een kleine kerstmarkt en de toegang tot kerk en festival is gratis.",
-      "image": "img/zutphen-kerstfestival-walburgiskerk-2026-12-19.jpg",
-      "url": "https://walburgiskerk.nl/agenda/kerstfestival/",
-      "linkLabel": "Website Walburgiskerk",
-      "source": "https://walburgiskerk.nl/agenda/kerstfestival/",
-      "added": "2026-12-14"
-    },
-    {
       "id": "zutphen-kerstvakantieactiviteiten-jongeren-2026-12-21",
       "title": "Gratis kerstvakantieactiviteiten voor jongeren",
       "town": "Zutphen",
@@ -240,54 +224,6 @@
       "linkLabel": "Bekijk in de agenda",
       "source": "https://www.inzutphen.nl/nl/uitagenda/alle-evenementen/1218153108/kerstvakantieactiviteiten",
       "added": "2026-12-21"
-    },
-    {
-      "id": "baak-kerst-marlies-claasen-2026-12-23",
-      "title": "Kerst met Marlies Claasen",
-      "town": "Baak",
-      "category": "Muziek",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "time": "19:30 – 22:00",
-      "venue": "Sint-Martinuskerk, Wichmondseweg 17",
-      "summary": "Zangeres Marlies Claasen zingt voor de derde keer een avond vol kerstliederen in de Sint-Martinuskerk. De toegang is een vrije gift en na afloop biedt de kerk een borrel aan; aanmelden gaat via Stichting Muze.",
-      "image": "img/baak-kerst-marlies-claasen-2026-12-23.jpg",
-      "url": "https://www.stichtingmuze.nl/event-details/kerst-met-marlies-claasen-1",
-      "linkLabel": "Website Stichting Muze",
-      "source": "https://totslotinbronckhorst.nl/Kerst-met-Marlies-Claasen",
-      "added": "2026-12-14"
-    },
-    {
-      "id": "hengelo-kerstborrel-de-zwaan-2026-12-23",
-      "title": "De Hengelse kerstborrel met Livin Room",
-      "town": "Hengelo",
-      "category": "Muziek",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "time": "Vanaf 19:00",
-      "venue": "Café De Zwaan, Spalstraat 3",
-      "summary": "Café De Zwaan houdt twee dagen voor kerst een kerstborrel met live muziek van de band Livin Room. Kaarten kosten €16 en zijn online te koop.",
-      "image": "img/hengelo-kerstborrel-de-zwaan-2026-12-23.webp",
-      "url": "https://zwaanhengelo.nl/agenda",
-      "linkLabel": "Website Café De Zwaan",
-      "source": "https://zwaanhengelo.nl/agenda",
-      "added": "2026-12-14"
-    },
-    {
-      "id": "zutphen-inloopatelier-recycle-art-2026-12-23",
-      "title": "Inloopatelier Recycle Art",
-      "town": "Zutphen",
-      "category": "Museum",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "time": "14:00 – 15:30",
-      "venue": "Het Auditorium, 's Gravenhof 4",
-      "summary": "Maak van plastic afval een zeemonster, palmboom of kerstbal, geïnspireerd op kunstenaars uit de tentoonstelling Colourful World. Meedoen is gratis en zonder aanmelden; kinderen onder de 6 jaar komen liefst met een begeleider.",
-      "image": "img/zutphen-inloopatelier-recycle-art-2026-12-23.jpg",
-      "url": "https://museazutphen.nl/agenda/inloopatelier-recycle-art/",
-      "linkLabel": "Website Musea Zutphen",
-      "source": "https://museazutphen.nl/agenda/",
-      "added": "2026-12-16"
     },
     {
       "id": "warnsveld-expositie-anita-van-brederode-2026-12-23",
@@ -560,6 +496,22 @@
       "linkLabel": "Bekijk in de agenda",
       "source": "https://www.inzutphen.nl/nl/uitagenda/alle-evenementen/2007385786/koopzondag-december-1",
       "added": "2026-12-21"
+    },
+    {
+      "id": "zutphen-instaprondleiding-colourful-world-2026-12-27",
+      "title": "Instaprondleiding Colourful World",
+      "town": "Zutphen",
+      "category": "Museum",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "time": "13:00 – 14:00",
+      "venue": "Museum Henriette Polak, ’s-Gravenhof 4",
+      "summary": "Loop mee langs de Caribische kunst uit de collectie van Jan Gulmans en hoor meer over de makers. De rondleiding is gratis; je hebt wel een geldig museumkaartje nodig.",
+      "image": "img/zutphen-instaprondleiding-colourful-world-2026-12-27.jpg",
+      "url": "https://museazutphen.nl/agenda/instaprondleiding-colourful-world/",
+      "linkLabel": "Website Musea Zutphen",
+      "source": "https://museazutphen.nl/agenda/instaprondleiding-colourful-world/",
+      "added": "2026-12-24"
     },
     {
       "id": "zutphen-literair-nachtcafe-2026-12-28",
@@ -914,6 +866,22 @@
       "added": "2026-12-16"
     },
     {
+      "id": "zutphen-socratisch-gesprek-2027-01-08",
+      "title": "Socratisch gesprek over betrokkenheid",
+      "town": "Zutphen",
+      "category": "Lezing",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "time": "14:00 – 17:00",
+      "venue": "Dat Bolwerck, Zaadmarkt 112",
+      "summary": "Met hooguit acht deelnemers onderzoek je wat betrokkenheid is, onder leiding van gespreksleider Paul Wokke. Meedoen kost € 10, inclusief koffie of thee.",
+      "image": "img/zutphen-socratisch-gesprek-2027-01-08.jpg",
+      "url": "https://www.datbolwerck.nl/agenda/socratisch-gesprek-over-betrokkenheid",
+      "linkLabel": "Website Dat Bolwerck",
+      "source": "https://www.datbolwerck.nl/agenda/socratisch-gesprek-over-betrokkenheid",
+      "added": "2026-12-24"
+    },
+    {
       "id": "baak-dikke-dames-schilderen-2027-01-09",
       "title": "Workshop Dikke Dames schilderen",
       "town": "Baak",
@@ -1056,6 +1024,22 @@
       "linkLabel": "Website Theater Hanzehof",
       "source": "https://hanzehof.nl/nl/voorstelling/jeugdorkest-nederland-1001/",
       "added": "2026-12-14"
+    },
+    {
+      "id": "brummen-neighbours-bluesband-2027-01-10",
+      "title": "Cultuurzondag: De Neighbours Bluesband",
+      "town": "Brummen",
+      "category": "Muziek",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "time": "14:30 – 16:30",
+      "venue": "De Vroolijke Frans, Oeken",
+      "summary": "Deze zeskoppige band uit Zwolle opent het cultuurjaar met blues, pop en rock, van Buddy Guy tot Herman Brood. Het optreden in de zaal is gratis.",
+      "image": "img/brummen-neighbours-bluesband-2027-01-10.jpg",
+      "url": "https://www.devroolijkefrans.nl/cultuurprogramma/cultuurzondag-met-de-neighbours-bluesband/",
+      "linkLabel": "Website De Vroolijke Frans",
+      "source": "https://www.devroolijkefrans.nl/cultuurprogramma/cultuurzondag-met-de-neighbours-bluesband/",
+      "added": "2026-12-24"
     },
     {
       "id": "zutphen-open-podium-lets-create-2027-01-12",
@@ -1218,6 +1202,22 @@
       "added": "2026-12-21"
     },
     {
+      "id": "zutphen-opening-zwart-wit-tonen-2027-01-16",
+      "title": "Opening Zwart wit tonen met dans",
+      "town": "Zutphen",
+      "category": "Museum",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "time": "15:00 – 17:00",
+      "venue": "Dat Bolwerck, Zaadmarkt 112",
+      "summary": "Kunstenaar Martin Brandsma opent zijn solotentoonstelling over de klapekster met een dansproloog. Vooraf deelt Hans Wopereis zijn gedachten over het werk.",
+      "image": "img/zutphen-opening-zwart-wit-tonen-2027-01-16.jpg",
+      "url": "https://www.datbolwerck.nl/agenda/opening-zwart-wit-tonen",
+      "linkLabel": "Website Dat Bolwerck",
+      "source": "https://www.datbolwerck.nl/agenda/opening-zwart-wit-tonen",
+      "added": "2026-12-24"
+    },
+    {
       "id": "voorst-doorstapwandeling-de-hoven-2027-01-17",
       "title": "IVN Doorstapwandeling de Hoven",
       "town": "Voorst",
@@ -1296,6 +1296,22 @@
       "linkLabel": "Website Dat Bolwerck",
       "source": "https://www.datbolwerck.nl/agenda",
       "added": "2026-12-20"
+    },
+    {
+      "id": "zutphen-open-podium-hanzehof-2027-01-19",
+      "title": "Open Podium in de theaterfoyer",
+      "town": "Zutphen",
+      "category": "Muziek",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "time": "20:15",
+      "venue": "Theater Hanzehof, foyer",
+      "summary": "Drie amateuracts uit de regio krijgen elk een half uur het podium, van bands tot spoken word. De avond is gratis en reserveren hoeft niet.",
+      "image": "img/zutphen-open-podium-hanzehof-2027-01-19.webp",
+      "url": "https://hanzehof.nl/nl/voorstelling/open-podium-1901/",
+      "linkLabel": "Website Theater Hanzehof",
+      "source": "https://hanzehof.nl/nl/voorstelling/open-podium-1901/",
+      "added": "2026-12-24"
     },
     {
       "id": "gorssel-bieblab-ai-2027-01-20",
@@ -1826,6 +1842,38 @@
       "added": "2026-12-19"
     },
     {
+      "id": "zutphen-instaprondleiding-colourful-world-2027-01-31",
+      "title": "Instaprondleiding Colourful World",
+      "town": "Zutphen",
+      "category": "Museum",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "time": "12:30 – 13:30",
+      "venue": "Museum Henriette Polak, ’s-Gravenhof 4",
+      "summary": "Een gids vertelt over de Caribische kunst uit de verzameling van Jan Gulmans. Meelopen is gratis, maar je hebt wel een geldig museumkaartje nodig.",
+      "image": "img/zutphen-instaprondleiding-colourful-world-2027-01-31.jpg",
+      "url": "https://museazutphen.nl/agenda/",
+      "linkLabel": "Website Musea Zutphen",
+      "source": "https://www.inzutphen.nl/nl/uitagenda/alle-evenementen/3819223468/instaprondleiding-colourful-world",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "zutphen-rondleiding-zwart-wit-tonen-2027-01-31",
+      "title": "Zondagochtendrondleiding Zwart wit tonen",
+      "town": "Zutphen",
+      "category": "Museum",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "time": "9:30 – 11:00",
+      "venue": "Dat Bolwerck, Zaadmarkt 112",
+      "summary": "Bekijk vóór openingstijd met een kleine groep en een gids de tentoonstelling van Martin Brandsma over de klapekster. Een kaartje kost € 2,50, met koffie of thee na afloop.",
+      "image": "img/zutphen-rondleiding-zwart-wit-tonen-2027-01-31.jpg",
+      "url": "https://www.datbolwerck.nl/agenda/zondagochtendrondleiding-zwart-wit-tonen",
+      "linkLabel": "Website Dat Bolwerck",
+      "source": "https://www.datbolwerck.nl/agenda/zondagochtendrondleiding-zwart-wit-tonen",
+      "added": "2026-12-24"
+    },
+    {
       "id": "zutphen-filosofiecafe-pieter-hoexum-2027-02-03",
       "title": "Filosofiecafé: Heel gewoon",
       "town": "Zutphen",
@@ -1872,6 +1920,22 @@
       "linkLabel": "Website Achterhoeks Planetarium",
       "source": "https://totslotinbronckhorst.nl/Open-Achterhoeks-Planetarium",
       "added": "2026-12-23"
+    },
+    {
+      "id": "voorst-verlichte-carnavalsoptocht-2027-02-05",
+      "title": "Verlichte avondcarnavalsoptocht",
+      "town": "Voorst",
+      "category": "Feest",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "time": "Vanaf 18:30",
+      "venue": "Straten van Voorst, feest in de circustent",
+      "summary": "Verlichte carnavalswagens rijden in het donker door Voorst, georganiseerd door CV Circus Voorst. Na de optocht is er bij de finish een feest in de circustent.",
+      "image": "img/voorst-verlichte-carnavalsoptocht-2027-02-05.png",
+      "url": "https://cvcircusvoorst.nl/avondoptocht/",
+      "linkLabel": "Website CV Circus Voorst",
+      "source": "https://www.bezoekvoorst.nl/nl/zien-doen/evenementen-overzicht/1658741965/verlichte-avondcarnavalsoptocht-door-voorst",
+      "added": "2026-12-24"
     },
     {
       "id": "zutphen-pubquiz-ladies-circle-2027-02-06",
@@ -1968,6 +2032,22 @@
       "linkLabel": "Bekijk op wichmondvierakker.nl",
       "source": "https://wichmondvierakker.nl/landschap-vierakker-lezing-over-korstmossen/",
       "added": "2026-12-14"
+    },
+    {
+      "id": "zutphen-roots-to-rely-on-2027-02-09",
+      "title": "Do you have roots to rely on?",
+      "town": "Zutphen",
+      "category": "Museum",
+      "start": "2027-02-09",
+      "end": "2027-03-28",
+      "time": "Opening 9 feb 20:00 – 21:30, daarna tijdens openingstijden",
+      "venue": "Dat Bolwerck, Zaadmarkt 112",
+      "summary": "Zestien studenten van de kunstacademie in Reims tonen werk dat ontstond in Nederlandse natuurgebieden. De opening, met onder meer performance en film, is gratis.",
+      "image": "img/zutphen-roots-to-rely-on-2027-02-09.jpg",
+      "url": "https://www.datbolwerck.nl/agenda/do-you-have-roots-to-rely-on-presentatie-van-studenten-van-kunstacademie-esad-uit-reims",
+      "linkLabel": "Website Dat Bolwerck",
+      "source": "https://www.datbolwerck.nl/agenda/do-you-have-roots-to-rely-on-presentatie-van-studenten-van-kunstacademie-esad-uit-reims",
+      "added": "2026-12-24"
     },
     {
       "id": "zutphen-rob-scheepers-2027-02-11",
@@ -2130,6 +2210,22 @@
       "added": "2026-12-23"
     },
     {
+      "id": "vorden-denise-jannah-hackfort-2027-02-14",
+      "title": "Valentijnsconcert met Denise Jannah",
+      "town": "Vorden",
+      "category": "Muziek",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "time": "15:00 – 17:00 (welkom vanaf 14:30)",
+      "venue": "Kasteel Hackfort, Baakseweg 8",
+      "summary": "Jazzzangeres Denise Jannah zingt liefdesliedjes, begeleid door gitarist Wolf Martini. Kaarten kosten € 22,50 en zijn te koop via Natuurmonumenten.",
+      "image": "img/vorden-denise-jannah-hackfort-2027-02-14.jpg",
+      "url": "https://keukenvanhackfort.nl/evenement/live-in-kasteel-hackfort-valentijns-concert-met-denise-jannah/",
+      "linkLabel": "Website Keuken van Hackfort",
+      "source": "https://keukenvanhackfort.nl/evenement/live-in-kasteel-hackfort-valentijns-concert-met-denise-jannah/",
+      "added": "2026-12-24"
+    },
+    {
       "id": "zutphen-ralph-van-raat-planets-2027-02-18",
       "title": "Ralph van Raat – The Planets",
       "town": "Zutphen",
@@ -2176,6 +2272,86 @@
       "linkLabel": "Website Brummen Cultuur",
       "source": "https://brummencultuur.nl/agenda/film/filmhuis-boekensteun-02-27",
       "added": "2026-12-23"
+    },
+    {
+      "id": "zutphen-andre-manuel-2027-02-19",
+      "title": "André Manuel – De Eenzame Ziel",
+      "town": "Zutphen",
+      "category": "Theater",
+      "start": "2027-02-19",
+      "end": "2027-02-19",
+      "time": "20:15",
+      "venue": "Theater Hanzehof, Theaterzaal",
+      "summary": "In deze cabaretvoorstelling probeert de laatste komiek op aarde een zaal vol humeurige kunstmatige intelligentie aan het lachen te krijgen. Kaarten kosten € 21,50.",
+      "image": "img/zutphen-andre-manuel-2027-02-19.webp",
+      "url": "https://hanzehof.nl/nl/voorstelling/andrc-manuel/",
+      "linkLabel": "Website Theater Hanzehof",
+      "source": "https://hanzehof.nl/nl/voorstelling/andrc-manuel/",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "toldijk-planetarium-publieksavond-2027-02-19",
+      "title": "Open avond Achterhoeks Planetarium",
+      "town": "Toldijk",
+      "category": "Kinderen",
+      "start": "2027-02-19",
+      "end": "2027-02-19",
+      "time": "Zie website",
+      "venue": "Achterhoeks Planetarium, Hoogstraat",
+      "summary": "Bekijk sterren en planeten in het zelfgebouwde planetarium van Henk Olthof, die er ruim 35 jaar aan werkte. Ook bij bewolkt weer is er genoeg te zien; meld je vooraf aan.",
+      "image": "img/toldijk-planetarium-publieksavond-2027-02-19.jpg",
+      "url": "https://www.achterhoeksplanetarium.nl/",
+      "linkLabel": "Website Achterhoeks Planetarium",
+      "source": "https://totslotinbronckhorst.nl/agenda",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "zutphen-herman-van-veen-2027-02-20",
+      "title": "Herman van Veen",
+      "town": "Zutphen",
+      "category": "Muziek",
+      "start": "2027-02-20",
+      "end": "2027-02-21",
+      "time": "20:00",
+      "venue": "Buitensociëteit, Zutphen",
+      "summary": "Herman van Veen staat twee avonden in Zutphen met zijn ensemble onder leiding van Edith Leerkes. Kaarten kosten € 49,50.",
+      "image": "img/zutphen-herman-van-veen-2027-02-20.webp",
+      "url": "https://hanzehof.nl/nl/voorstelling/herman-van-veen/",
+      "linkLabel": "Website Theater Hanzehof",
+      "source": "https://hanzehof.nl/nl/voorstelling/herman-van-veen/",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "hengelo-g-roots-2027-02-20",
+      "title": "Gospelkoor G-Roots",
+      "town": "Hengelo",
+      "category": "Muziek",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "time": "20:00",
+      "venue": "Remigiuskerk, Hengelo (Gld)",
+      "summary": "G-Roots zingt moderne black gospel, soul en Nederlandstalige opwekkingsliederen. Een kaartje kost € 20, inclusief koffie of thee.",
+      "image": "img/hengelo-g-roots-2027-02-20.jpg",
+      "url": "https://vriendenvandehengeloseremigiuskerk.nl/winkel/g-roots/",
+      "linkLabel": "Website Vrienden van de Remigiuskerk",
+      "source": "https://vriendenvandehengeloseremigiuskerk.nl/winkel/g-roots/",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "eefde-reina-lupa-2027-02-21",
+      "title": "Reïna Lupa – Spaanse renaissancemuziek",
+      "town": "Eefde",
+      "category": "Muziek",
+      "start": "2027-02-21",
+      "end": "2027-02-21",
+      "time": "11:30 – 13:15",
+      "venue": "Kapel op ’t Rijsselt, Mettrayweg 25",
+      "summary": "Vier zangers en vijf instrumentalisten brengen lichtvoetige muziek uit de Spaanse renaissance, onder leiding van Enrique López-Cortón. Entree € 26, tot en met 18 jaar gratis.",
+      "image": "img/eefde-reina-lupa-2027-02-21.jpg",
+      "url": "https://www.kapeloptrijsselt.nl/concert/capella-sancta-maria/",
+      "linkLabel": "Website Kapel op ’t Rijsselt",
+      "source": "https://www.kapeloptrijsselt.nl/concert/capella-sancta-maria/",
+      "added": "2026-12-24"
     }
   ]
 }
